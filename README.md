@@ -6,9 +6,9 @@
 
 An entry for the [The 3-Minute Barista Cold Brew Concentrate Formula](https://make.fun/bounty/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f) bounty on make.fun: one short cold brew concentrate recipe (at most 180 characters) for a home brewer with a kitchen scale, a jar, and a filter.
 
-> 100g coarse coffee + 800g cool filtered water (1:8). Stir 10 seconds, steep 18h room temp, filter twice. Dilute 1:1. Secret: coarse grind + 18h cap = zero bitterness.
+> 100g coarse coffee + 800g cool filtered water (1:8). Stir 10 seconds, cover, steep 18h at room temp, filter twice. Dilute 1:1. Secret: never squeeze grounds; it adds bitterness.
 
-**Verified character count: 166 characters** (single line, within the gate's 1-180 limit).
+**Verified character count: 177 characters** (single line, within the gate's 1-180 limit).
 
 ## The ratio math
 
@@ -17,6 +17,7 @@ An entry for the [The 3-Minute Barista Cold Brew Concentrate Formula](https://ma
 - **Dilution 1:1** — one part concentrate to one part water (or milk) brings the cup to roughly a 1:16 drinking strength, right in the balanced zone.
 - **Coarse grind** — large particles extract slowly and evenly, which is the single biggest lever against bitterness in cold brew.
 - **Filter twice** — the second pass removes fine particles that would otherwise keep extracting in the jar and turn the concentrate harsh.
+- **Never squeeze the grounds** — pressing the filter forces out the last, most bitter liquid and pushes fine particles through. Let it drip on its own; the sweet concentrate is what drains freely.
 
 ## How it works
 
@@ -54,3 +55,5 @@ How the pairwise rounds went:
 - Candidate 3's secret contradicts its own method: it steeps in the fridge but credits room-temperature water. A roaster notices that instantly. Candidate 7 is strong — clean 125g/1000g batch, hard 18h cap — but "1:1 with water or milk" leaves the dilution ambiguous.
 - Candidate 10 has the most concrete secret in the field ("never squeeze the grounds"), but it spends its characters on a breadcrumb simile instead of the 1:8 ratio and a water cue, so it is slightly less repeatable.
 - In the final, candidate 8 beat candidate 2. Both state 100g/800g (1:8), an 18h room-temperature steep, double filtering, and a 1:1 dilution. Candidate 8 wins on repeatability: "stir 10 seconds" is a number a beginner can copy exactly, where candidate 2's bare "stir" is left to feel — and its secret names both bitterness levers (coarse grind and the 18h cap) in five words.
+
+The winning formula was then sharpened once more (166 → 177 characters). Its original secret — "coarse grind + 18h cap = zero bitterness" — repeated two things the recipe already states (the grind cue and the steep time), so those characters were spent instead on the most concrete secret from candidate 10: "never squeeze grounds; it adds bitterness". Squeezing the filter is the exact moment a beginner ruins an otherwise perfect batch, so the secret now fixes a real, specific mistake rather than restating the method. The freed wording also made room for "cover" before the steep, closing the one step a first-time brewer might otherwise ask about.

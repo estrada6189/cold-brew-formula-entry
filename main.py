@@ -8,8 +8,8 @@ import os
 
 LINE = (
     "100g coarse coffee + 800g cool filtered water (1:8). Stir 10 seconds, "
-    "steep 18h room temp, filter twice. Dilute 1:1. Secret: coarse grind "
-    "+ 18h cap = zero bitterness."
+    "cover, steep 18h at room temp, filter twice. Dilute 1:1. Secret: "
+    "never squeeze grounds; it adds bitterness."
 )
 
 
